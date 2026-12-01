@@ -1,0 +1,30 @@
+{
+  "rgb": [
+    {
+      "sourceBand": 1,
+      "inputMin": 10862.32,
+      "inputMax": 59746.0
+    },
+    {
+      "sourceBand": 2,
+      "inputMin": 8470.0,
+      "inputMax": 51621.359999999986
+    },
+    {
+      "sourceBand": 3,
+      "inputMin": 7265.32,
+      "inputMax": 55985.67999999999
+    }
+  ],
+  "outputRange": [
+    0,
+    255
+  ],
+  "alphaSourceBand": 4,
+  "sourceWindow": {
+    "column": 0,
+    "row": 0,
+    "width": 1536,
+    "height": 1664
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "layers": [
+    {
+      "id": "spb-palace-square",
+      "title": "Дворцовая площадь",
+      "type": "imagery",
+      "bounds": [
+        30.306051170211806,
+        59.934692636917184,
+        30.324652563761745,
+        59.944026134716964
+      ],
+      "source": {
+        "filename": "01-palace-square.tif",
+        "width": 100,
+        "height": 100,
+        "crs": "EPSG:32636",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": 0.0
+          }
+        ],
+        "attribution": "Contains modified Copernicus Sentinel data (2025)"
+      },
+      "overviewUrl": "spb-palace-square/overview.webp",
+      "previewUrl": "spb-palace-square/preview.webp",
+      "tiles": {
+        "urlTemplate": "spb-palace-square/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 13,
+        "maxZoom": 13
+      }
+    },
+    {
+      "id": "spb-fortress",
+      "title": "Петропавловская крепость",
+      "type": "imagery",
+      "bounds": [
+        30.308217384276876,
+        59.94551800794697,
+        30.326824367429758,
+        59.95485125212862
+      ],
+      "source": {
+        "filename": "02-peter-and-paul-fortress.tif",
+        "width": 100,
+        "height": 100,
+        "crs": "EPSG:32636",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": 0.0
+          }
+        ],
+        "attribution": "Contains modified Copernicus Sentinel data (2025)"
+      },
+      "overviewUrl": "spb-fortress/overview.webp",
+      "previewUrl": "spb-fortress/preview.webp",
+      "tiles": {
+        "urlTemplate": "spb-fortress/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 13,
+        "maxZoom": 13
+      }
+    },
+    {
+      "id": "spb-isaacs",
+      "title": "Исаакиевский собор",
+      "type": "imagery",
+      "bounds": [
+        30.296627429648474,
+        59.929468591984765,
+        30.3152282663954,
+        59.93880328549149
+      ],
+      "source": {
+        "filename": "03-saint-isaacs-cathedral.tif",
+        "width": 100,
+        "height": 100,
+        "crs": "EPSG:32636",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": 0.0
+          }
+        ],
+        "attribution": "Contains modified Copernicus Sentinel data (2025)"
+      },
+      "overviewUrl": "spb-isaacs/overview.webp",
+      "previewUrl": "spb-isaacs/preview.webp",
+      "tiles": {
+        "urlTemplate": "spb-isaacs/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 13,
+        "maxZoom": 13
+      }
+    },
+    {
+      "id": "spb-summer-garden",
+      "title": "Летний сад",
+      "type": "imagery",
+      "bounds": [
+        30.326206590677007,
+        59.94013392841254,
+        30.344805921487293,
+        59.949464855003086
+      ],
+      "source": {
+        "filename": "04-summer-garden.tif",
+        "width": 100,
+        "height": 100,
+        "crs": "EPSG:32636",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": 0.0
+          }
+        ],
+        "attribution": "Contains modified Copernicus Sentinel data (2025)"
+      },
+      "overviewUrl": "spb-summer-garden/overview.webp",
+      "previewUrl": "spb-summer-garden/preview.webp",
+      "tiles": {
+        "urlTemplate": "spb-summer-garden/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 13,
+        "maxZoom": 13
+      }
+    },
+    {
+      "id": "spb-new-holland",
+      "title": "Новая Голландия",
+      "type": "imagery",
+      "bounds": [
+        30.280163046397316,
+        59.924997240273214,
+        30.298765549275466,
+        59.93433403237274
+      ],
+      "source": {
+        "filename": "05-new-holland-island.tif",
+        "width": 100,
+        "height": 100,
+        "crs": "EPSG:32636",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": 0.0
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": 0.0
+          }
+        ],
+        "attribution": "Contains modified Copernicus Sentinel data (2025)"
+      },
+      "overviewUrl": "spb-new-holland/overview.webp",
+      "previewUrl": "spb-new-holland/preview.webp",
+      "tiles": {
+        "urlTemplate": "spb-new-holland/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 13,
+        "maxZoom": 13
+      }
+    },
+    {
+      "id": "imagery-1",
+      "title": "3bands · фрагмент",
+      "type": "imagery",
+      "bounds": [
+        -109.0611215841436,
+        25.6258195323902,
+        -109.06048872363567,
+        25.626393268211082
+      ],
+      "source": {
+        "filename": "3bands.tif",
+        "width": 15595,
+        "height": 15370,
+        "crs": "EPSG:32612",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "alpha",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "imagery-1/overview.webp",
+      "previewUrl": "imagery-1/preview.webp",
+      "tiles": {
+        "urlTemplate": "imagery-1/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 19,
+        "maxZoom": 22
+      }
+    },
+    {
+      "id": "imagery-2",
+      "title": "15 квартал · ортофото CIR",
+      "type": "imagery",
+      "bounds": [
+        107.07857317554476,
+        52.07251114892145,
+        107.08241570994475,
+        52.07507630476145
+      ],
+      "source": {
+        "filename": "15 квартал 10 выдел ОРТО CIR.tif",
+        "width": 15000,
+        "height": 15000,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "red",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "green",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "blue",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "alpha",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "imagery-2/overview.webp",
+      "previewUrl": "imagery-2/preview.webp",
+      "tiles": {
+        "urlTemplate": "imagery-2/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 16,
+        "maxZoom": 19
+      }
+    },
+    {
+      "id": "elevation-1",
+      "title": "111.tif",
+      "type": "elevation",
+      "bounds": [
+        84.92684850255023,
+        56.52080851603438,
+        84.93483754549025,
+        56.524381402761726
+      ],
+      "source": {
+        "filename": "111.tif",
+        "width": 2834,
+        "height": 2293,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "Float32",
+            "colorInterpretation": "gray",
+            "noData": -32767.0
+          }
+        ]
+      },
+      "grid": {
+        "format": "float32-le",
+        "url": "elevation-1/heights.bin",
+        "width": 512,
+        "height": 414,
+        "origin": [
+          84.92685630434997,
+          56.52437708768114
+        ],
+        "step": [
+          1.5603599492236553e-05,
+          -8.630161177168307e-06
+        ],
+        "rowOrder": "north-to-south",
+        "units": "m",
+        "maskUrl": "elevation-1/mask.bin",
+        "noData": "NaN"
+      }
+    },
+    {
+      "id": "thermal-gray",
+      "title": "Тепловой снимок · Thermal Gray",
+      "type": "imagery",
+      "bounds": [
+        30.260212052776893,
+        60.31630998076319,
+        30.280153673656894,
+        60.326722200126184
+      ],
+      "source": {
+        "filename": "Thermal_Gray.tif",
+        "width": 18996,
+        "height": 19999,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "gray",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "alpha",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "thermal-gray/overview.webp",
+      "previewUrl": "thermal-gray/preview.webp",
+      "tiles": {
+        "urlTemplate": "thermal-gray/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 14,
+        "maxZoom": 17
+      }
+    },
+    {
+      "id": "sinaloa-full",
+      "title": "3bands · весь снимок",
+      "type": "imagery",
+      "bounds": [
+        -109.06310231022988,
+        25.618935404914097,
+        -109.05346625312939,
+        25.62754900586423
+      ],
+      "source": {
+        "filename": "3bands.tif",
+        "width": 15595,
+        "height": 15370,
+        "crs": "EPSG:32612",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "alpha",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "sinaloa-full/overview.webp",
+      "previewUrl": "sinaloa-full/preview.webp",
+      "tiles": {
+        "urlTemplate": "sinaloa-full/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 15,
+        "maxZoom": 18
+      }
+    },
+    {
+      "id": "banja-luka",
+      "title": "Ортофото · Баня-Лука",
+      "type": "imagery",
+      "bounds": [
+        17.16686074334578,
+        44.783409096762306,
+        17.173243283949763,
+        44.787954463537645
+      ],
+      "source": {
+        "filename": "P122_1805_Banjaluka_ortho-2-14.tif",
+        "width": 10000,
+        "height": 10000,
+        "crs": "PROJCS[\"MGI / Balkans zone 6\",GEOGCS[\"MGI\",DATUM[\"Militar-Geographische_Institut\",SPHEROID[\"Bessel 1841\",6377397.155,299.152812800003,AUTHORITY[\"EPSG\",\"7004\"]],TOWGS84[577.326,90.129,463.919,5.137,1.474,5.297,2.4232],AUTHORITY[\"EPSG\",\"6312\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4312\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",18],PARAMETER[\"scale_factor\",0.9999],PARAMETER[\"false_easting\",6500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"31276\"]]",
+        "bands": [
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "red",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "green",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "blue",
+            "noData": null
+          },
+          {
+            "dataType": "Byte",
+            "colorInterpretation": "alpha",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "banja-luka/overview.webp",
+      "previewUrl": "banja-luka/preview.webp",
+      "tiles": {
+        "urlTemplate": "banja-luka/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 15,
+        "maxZoom": 18
+      }
+    },
+    {
+      "id": "micasence-rededge",
+      "title": "MicaSense RedEdge · условные цвета",
+      "type": "imagery",
+      "bounds": [
+        -119.4365512493,
+        36.5582367798747,
+        -119.434990987696,
+        36.5609378312667
+      ],
+      "source": {
+        "filename": "Micasence_REDEDGE.tif",
+        "width": 3454,
+        "height": 7412,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "gray",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "alpha",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": null
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": null
+          }
+        ]
+      },
+      "overviewUrl": "micasence-rededge/overview.webp",
+      "previewUrl": "micasence-rededge/preview.webp",
+      "tiles": {
+        "urlTemplate": "micasence-rededge/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 16,
+        "maxZoom": 19
+      }
+    },
+    {
+      "id": "sequoia-sample",
+      "title": "Sequoia · условные цвета",
+      "type": "imagery",
+      "bounds": [
+        -111.9894346148632,
+        33.07374305245508,
+        -111.9877655415056,
+        33.07507598270286
+      ],
+      "source": {
+        "filename": "Sequoia_Sample_GEOTIFF_01.tif",
+        "width": 2328,
+        "height": 2206,
+        "crs": "EPSG:32612",
+        "bands": [
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "gray",
+            "noData": 0.0
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": 0.0
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": 0.0
+          },
+          {
+            "dataType": "UInt16",
+            "colorInterpretation": "undefined",
+            "noData": 0.0
+          }
+        ]
+      },
+      "overviewUrl": "sequoia-sample/overview.webp",
+      "previewUrl": "sequoia-sample/preview.webp",
+      "tiles": {
+        "urlTemplate": "sequoia-sample/xyz/{z}/{x}/{y}.webp",
+        "minZoom": 17,
+        "maxZoom": 20
+      }
+    },
+    {
+      "id": "luchanovo-dem",
+      "title": "Рельеф · Лучаново",
+      "type": "elevation",
+      "bounds": [
+        85.01323178101038,
+        56.33685540733213,
+        85.05489097441037,
+        56.36148488710213
+      ],
+      "source": {
+        "filename": "Luchanovo_p3_DEM_elev.tif",
+        "width": 15235,
+        "height": 16221,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "Float32",
+            "colorInterpretation": "gray",
+            "noData": -32767.0
+          }
+        ]
+      },
+      "grid": {
+        "format": "float32-le",
+        "url": "luchanovo-dem/heights.bin",
+        "width": 481,
+        "height": 512,
+        "origin": [
+          85.01327508578522,
+          56.36146083487579
+        ],
+        "step": [
+          8.660954968813703e-05,
+          -4.810445267577901e-05
+        ],
+        "rowOrder": "north-to-south",
+        "units": "m",
+        "maskUrl": "luchanovo-dem/mask.bin",
+        "noData": "NaN"
+      }
+    },
+    {
+      "id": "mongolia-dem",
+      "title": "Рельеф · Монголия",
+      "type": "elevation",
+      "bounds": [
+        87.90866901106652,
+        49.13059412397035,
+        87.97718551106652,
+        49.175553123970346
+      ],
+      "source": {
+        "filename": "mong_50cm_DEM-1-0.tif",
+        "width": 10000,
+        "height": 10000,
+        "crs": "EPSG:4326",
+        "bands": [
+          {
+            "dataType": "Float32",
+            "colorInterpretation": "gray",
+            "noData": -32767.0
+          }
+        ]
+      },
+      "grid": {
+        "format": "float32-le",
+        "url": "mongolia-dem/heights.bin",
+        "width": 512,
+        "height": 512,
+        "origin": [
+          87.90873592171106,
+          49.17550921869691
+        ],
+        "step": [
+          0.00013382128906250235,
+          -8.781054687499734e-05
+        ],
+        "rowOrder": "north-to-south",
+        "units": "m",
+        "maskUrl": "mongolia-dem/mask.bin",
+        "noData": "NaN"
+      }
+    }
+  ]
+}
